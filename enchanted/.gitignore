@@ -1,0 +1,54 @@
+# ===============================
+# Unreal Engine
+# ===============================
+
+# Compiled binaries
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal autosaves and logs
+*.autosave
+*.backup
+*.log
+
+# ===============================
+# Visual Studio / IDE
+# ===============================
+
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Rider / VSCode
+.idea/
+.vscode/
+
+# ===============================
+# OS junk
+# ===============================
+
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Unreal crash reports
+# ===============================
+
+*.dmp
+
+# ===============================
+# Allow essential Unreal files
+# ===============================
+
+!Config/
+!Content/
+!Source/
+!*.uproject
+!*.uplugin
