@@ -1,0 +1,53 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/shattered-sword.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/shattered-sword__1_.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/ice-spear.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/ice-bolt.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/ice-skate.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/snowflake-1.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/frozen-ring.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/spinning-blades.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/teleport.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/wave-crest.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/heavy-arrow.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/target-shot.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/fast-arrow.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/hand-wing.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/triple-needle.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/arrow-cluster.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/whirlwind.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/feather.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/high-kick.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/sword-in-stone.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/thunder-struck.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/healing.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/electric-whip.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/whip.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/tornado.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/paw-print.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/fast-forward-button.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/wolf-howl.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/wolf-head.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/cryo-chamber.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/beveled-star.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/ice-bomb.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/icicles-aura.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/life-tap.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/lightning-branches.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/heart-organ.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/dripping-sword.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/bloody-stash.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/neck-bite.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/katana.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchantedoddesy/enchanted/Content/SpellIcons/frostfire.uasset",
+				"C:/Users/Owner/github/RPGUnrealProgect/enchanted/Content/StarterContent/Architecture/Floor_400x400.uasset"
+			]
+		}
+	]
+}
